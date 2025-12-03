@@ -1,0 +1,18 @@
+# Hearing session data (user-specific)
+.hearing/session.json
+.hearing/handoff.md
+.hearing/product-draft.md
+.hearing/tech-draft.md
+
+# Keep .gitkeep
+!.hearing/.gitkeep
+
+# macOS
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
